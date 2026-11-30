@@ -1,0 +1,17 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: libreria_db
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: libreria_db
+      MYSQL_ROOT_PASSWORD: root_password
+      MYSQL_USER: libreria_user
+      MYSQL_PASSWORD: libreria_password
+    ports:
+      - "3307:3306"
+    volumes:
+      - libreria_db_data:/var/lib/mysql
+
+volumes:
+  libreria_db_data:
