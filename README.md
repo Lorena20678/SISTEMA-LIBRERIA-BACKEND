@@ -168,3 +168,7 @@ php artisan test
 
 - Las rutas son publicas por simplicidad (sin middleware de autenticacion en CRUD). Solo `/api/logout` y `/api/user` requieren token.
 - La paginacion por defecto es de 15 registros. Usar `?all=true` para obtener todos.
+
+## Versiones
+
+- **v1.0.0** (30/11/2026): Version inicial limpia del repositorio y base del sistema.
